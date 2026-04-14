@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<!--Title-->	
+<title>ETC by Daniel M.</title>
+
+<!--Title Image-->
+<link rel="shortcut icon" href="http://s2.postimg.org/vx7jbdt3p/Cake.png" 
+type="image/x-icon" />
+
+<!--URL image-->
+<link rel="shortcut icon" href="Images/Me.png" >
+
+<!--Style-->
+<style>
+
+	#DIAMOND {color:#099;}
+
+  #FAV {color:red;}
+
+  #SUBSCRIBE {color:blue;}
+
+	#Item {width:48;height:48}
+
+	#PMC {border-color:black}
+
+	#PMCAPP {border-radius:10px;width:45px;height:45px}
+
+	#TALKAPP {border-radius:10px;width:45px;height:45px}
+
+  #DEVAPP {border-radius:10px;width:45px;height:45px}
+
+	#SHOPIMG {width:24px;height:24px;border-radius:3px}
+
+  #SHOPSONGIMG {width:30px;height:30px;border-radius:5px}
+
+  #ShopTP {width:30px;height:30px;border-radius:5px}
+
+  #ShopTPTop {width:30px;width:30px;border-radius:100px}
+
+  #Highlight {background-color:white}
+
+  #BackHome {float:left}
+
+	body {background-color:lightgrey}
+
+  canvas {background-color:white;border-radius:10px}
+
+</style>
+
+<script>
+
+  var News = new Audio("Sounds/News.ogg")
+
+  function HowToPlayAlert() {setTimeout(function() {
+
+    News.play();
+
+    alert("---=How To Play ETC=---\n\nMove with the WASD keys(Like Minecraft)\n\nYou are the little Head on the screen. Try to get as much cake as possible\n\nTo Buy Different things, scroll down the page, find something you like, and click it's 'Image'\n\nThere are many upgrades and changes. Have fun and explore\n\nDon't worry about the little Heart image on the top of the game with the red number. It's alittle Sneak Peak at what shall be added in the Second ETC.\n\n-Dan")
+    },500);
+
+};
+
+</script>
+
+<!--jQuery src-->
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.10.1/jquery.min.js"></script>
+
+</head>
+<body onload="HowToPlayAlert()" >
+
+	 
+  
+  <!--Top Words-->
+  <h1 id="BackHome" > < <a href="index.html" >Home</a></h1><br/><br/><br/><br/><br/>
+
+  <center>
+
+  <b>This game is now complete and I am no longer working on it.<br/>
+
+  If you like this game don't forget to <a id="DIAMOND" >Diamond</a>, 
+  <a id="FAV" >Fav</a>, and <a id="SUBSCRIBE" >Subscribe</a>!
+  Also, tell me what you think of my game. Have Fun!!!<br/><br/><br/>
+
+
+  -My Little Logo-<br/>
+  (>^-^)>
+  <a href="http://www.planetminecraft.com/member/danthec00lman/" target="PMC">Danthec00lman</a>
+  <(^-^<) <br/><br/>
+  -My Main Logo-<br/>
+  <img src="Images/Logo.png" />
+  </b><br/>
+
+  <hr/>
+
+  <b>
+  Make sure to turn your volume up! There's sound in this game!<br/>
+  </b>
+
+  </center>
+
+  <!--ETC Name-->
+  <div id="GAME" >
+  <h1>ETC</h1>
+  
+  <!--ETC Game-->
+  <script src="Js/Etc/Game.js" ></script>
+  <!-- ITS ALL TRASH!!! <script src="Js/Info.js" ></script>-->
+
+  </div>
+
+  <br/><br/>
+
+  <acronym title="Go to Music" >
+  <a href="#MUSIC" ><img src="Images/Music.png" id="ShopTPTop" /></a>&nbsp&nbsp&nbsp</acronym>
+  <acronym title="Go to GameModes" >
+  <a href="#MODE" ><img src="Images/Difficulty.png" id="ShopTPTop" /></a>&nbsp&nbsp&nbsp</acronym>
+  <acronym title="Go to Income" >
+  <a href="#INCOME" ><img src="Images/Income.png" id="ShopTPTop" /></a>&nbsp&nbsp&nbsp</acronym>
+  <acronym title="Go to Powers" >
+  <a href="#POWERS" ><img src="Images/Power.png" id="ShopTPTop" /></a>&nbsp&nbsp&nbsp</acronym>
+  <acronym title="Go to Skins" >
+  <a href="#SKINS" ><img src="Images/Skins.png" id="ShopTPTop" /></a>&nbsp&nbsp&nbsp</acronym>
+  <acronym title="Go to Cakes" >
+  <a href="#CAKES" ><img src="Images/Cakes.png" id="ShopTPTop" /></a>&nbsp&nbsp&nbsp</acronym>
+  <acronym title="Go to Backgrounds" >
+  <a href="#BACKGROUNDS" ><img src="Images/GrassBackground.png" id="ShopTPTop" /></a>&nbsp&nbsp&nbsp</acronym>
+  <acronym title="Go to Boosts" >
+  <a href="#BOOSTS" ><img src="Images/Boosts.png" id="ShopTPTop" /></a>&nbsp&nbsp&nbsp</acronym>
+
+  <br/><br/>
+
+  <b>--- Show me My <a href="" onclick="ShowSpeed();return false" >Speed</a> ---
+
+  <a href="" onclick="HRes();return false" >Move</a> me to the center ---
+
+  Current <a href="" onclick="ShowCome();return false" >Income</a> ---<br/><br/></b>
+
+  <hr/>
+
+  <center>
+
+  <!--Buy Stuff-->
+  <h1 id="SHOP" >SHOP - Buy Stuff with Cake Coins!</h1>
+  <b>
+
+  </center>
+
+  <!--Music-->
+  <div id="MUSIC" >
+
+  <h1>  
+  <img src="Images/Music.gif" id="ShopTP" />
+  Music - Eliminate your boredom ~ 7 Items
+  <acronym title="Back to the Game!" >
+  <a href="#GAME" ><img src="Images/Back.png" id="ShopTP" /></a></acronym>
+  </h1>
+
+  Music by <a href="http://www.tannerhelland.com/music-directory/" target="MUSIC" >Tanner Helland</a>,
+   An Awesome Composer
+
+  <br/><hr/>
+
+  Rock/Retro
+
+  <br/><hr/>
+
+  <acronym title="King of the Desert by Tanner Helland" >
+    <img src="Images/KingDesert.png" id="SHOPSONGIMG" />
+    <audio controls>
+      <source src="Music/Desert.ogg" />
+    </audio>
+  </acronym>
+  King Of The Desert - Pretty Cool
+
+  <br/><hr/>
+
+  <acronym title="Clowns by Tanner Helland" >
+    <img src="Images/Clowns.png" id="SHOPSONGIMG" />
+    <audio controls>
+      <source src="Music/Clowns.ogg" />
+    </audio>
+  </acronym>
+  Clowns - Circus-Themed, Clowny, and Retro, One of my favorites
+
+  <br/><hr/>
+
+  Battle
+
+  <br/><hr/>
+
+  <acronym title="Those Who Fight Further by Tanner Helland" >
+    <img src="Images/FFurther.png" id="SHOPSONGIMG" />
+    <audio controls>
+      <source src="Music/Further.ogg" />
+    </audio>
+  </acronym>
+  Those Who Fight Further - Da Boss is here (This Music was made for a boss battle on Final Fantasy 7, An AWESOME game)
+
+  <br/><hr/>
+
+  <acronym title="Assault on Mist Castle by Tanner Helland" >
+    <img src="Images/Assault.png" id="SHOPSONGIMG" />
+    <audio controls>
+      <source src="Music/Assault.ogg" />
+    </audio>
+  </acronym>
+  Assault on Mist Castle -  Awesome
+
+  <br/><hr/>
+
+  <acronym title="Cyarons Gate by Tanner Helland" >
+    <img src="Images/Cyarons.png" id="SHOPSONGIMG" />
+    <audio controls>
+      <source src="Music/Cyarons.ogg" />
+    </audio>
+  </acronym>
+  Cyarons Gate - Cool Retro Battle
+
+  <br/><hr/>
+
+  Quiet/Sad
+
+  <br/><hr/>
+
+  <acronym title="Aeriths Theme by Tanner Helland" >
+    <img src="Images/Aeriths.png" id="SHOPSONGIMG" />
+    <audio controls>
+      <source src="Music/Aeriths.ogg" />
+    </audio>
+  </acronym>
+  Aeriths Theme - Its... Soothing... ^_^
+
+  <br/><hr/>
+
+  <acronym title="Deeper by Tanner Helland" >
+    <img src="Images/Deeper.png" id="SHOPSONGIMG" />
+    <audio controls>
+      <source src="Music/Deeper.ogg" />
+    </audio>
+  </acronym>
+  Deeper - Retro Music that gives you the feel of going deeper
+
+</div>
+
+<!--Gamemode-->
+  <div id="MODE" >
+
+    <h1>
+      <img src="Images/GameM.gif" id="ShopTP" />
+      Gamemode - Change the "Mode" of your "Game" ~ 5 Items
+      <acronym title="Back to the Game!" >
+      <a href="#GAME" ><img src="Images/Back.png" id="ShopTP" /></a>
+      </acronym>
+      </h1>
+
+    <a href="" onclick="EM();return false;" ><img src="Images/Easy.png" id="SHOPIMG" /></a>
+    Easy - Normal Mode<br/><hr/>
+
+    <a href="" onclick="MM();return false;" ><img src="Images/Med.png" id="SHOPIMG" /></a>
+    Medium - Cake is Timed to teleport after 1.5 seconds<br/><hr/>
+
+    <a href="" onclick="HM();return false;" ><img src="Images/Hard.png" id="SHOPIMG" /></a>
+    Hard - Cake is Timed to teleport after 1 second<br/><hr/>
+
+    <a href="" onclick="CM();return false;" ><img src="Images/Crip.png" id="SHOPIMG" /></a>
+    Crippled - Feel what it is like to be crippled and old.<br/>NOTE: This Changes your speed to 50px, but if you want your speed back, just change your difficulty to another one.<br/><hr/>
+
+    <a href="" onclick="IM();return false;" ><img src="Images/Impo.png" id="SHOPIMG" /></a>
+    Raining Cake Mode... CAKE!!! - This mode makes the cake move on the screen every millisecond (Thats fast). Which gives you ALOT of cake coins!!! (And we all want that!) - 2500 Cake coins (You do not know how helpful this is so I made it pricy...)
+
+  </div>
+
+<!--Income-->
+<div id="INCOME" >
+	
+	<h1>
+    <img src="Images/Income.gif" id="ShopTP" />
+    Income - Get Money every 12 Seconds ~ 5 Items
+    <acronym title="Back to the Game!" >
+  <a href="#GAME" ><img src="Images/Back.png" id="ShopTP" /></a>
+</acronym>
+  </h1>
+
+  (C) = Coins & (P) = Per & (S) = Second / (T) = Twelve / (M) = Minute / (H) = Hour
+
+  <br/><hr/>
+
+  <!--10-->
+    <acronym title="Income - #1 - 100 Cake Coins" >
+  <a href="" onclick="Income10();return false;" >
+<img src="Images/10.png" id="SHOPIMG" /></a> 
+    </acronym>
+  #1 - 100 Cake Coins ~ Get 10 cpts. / 50 cpm. / 3,000 cph.
+
+  <br/><hr/>
+
+  <!--20-->
+    <acronym title="Income - #2 - 200 Cake Coins" >
+  <a href="" onclick="Income20();return false;" >
+<img src="Images/20.png" id="SHOPIMG" /></a> 
+    </acronym>
+  #2 - 200 Cake Coins ~ Get 20 cpts. / 100 cpm. / 6,000 cph.
+
+  <br/><hr/>
+
+  <!--30-->
+    <acronym title="Income - #3 - 300 Cake Coins" >
+  <a href="" onclick="Income30();return false;" >
+<img src="Images/30.png" id="SHOPIMG" /></a> 
+    </acronym>
+  #3 - 300 Cake Coins ~ Get 30 cpts. / 150 cpm. / 9,000 cph.
+
+  <br/><hr/>
+
+  <!--40-->
+    <acronym title="Income - #4 - 400 Cake Coins" >
+  <a href="" onclick="Income40();return false;" >
+<img src="Images/40.png" id="SHOPIMG" /></a> 
+    </acronym>
+  #4 - 400 Cake Coins ~ Get 40 cpts. / 200 cpm. / 12,000 cph.
+
+  <br/><hr/>
+
+  <!--50-->
+    <acronym title="Income - #5 - 500 Cake Coins" >
+  <a href="" onclick="Income50();return false;" >
+<img src="Images/50.png" id="SHOPIMG" /></a> 
+    </acronym>
+  #5 - 500 Cake Coins ~ Get 50 cpts. / 250 cpm. / 15,000 cph.
+	
+</div>
+
+  <!--Powers-->
+  <div id="POWERS" >
+
+    <h1>
+    <img src="Images/Power.png" id="ShopTP" />
+    Powers - Power up! ~ 4 Items (That Work)
+    <acronym title="Back to the Game!" >
+  <a href="#GAME" ><img src="Images/Back.png" id="ShopTP" /></a>
+</acronym>
+  </h1>
+
+  <!--Speed-->
+    <acronym title="Power - Speed x2 - 25 Cake Coins" >
+  <a href="" onclick="SpeedPow();return false;" >
+<img src="Images/Speedpow.png" id="SHOPIMG" /></a> 
+    </acronym>
+  -Speed Greed- The Need for Speed makes you Run Like a Boss - 25 Cake Coins ~ Multiply your current Speed by 2 | Lasts 1 minute | WARNING - DO NOT buy if your speed is over 500
+
+  <br/><hr/>
+
+  <!--Magnet-->
+    <acronym title="Power - Magnet - 1000 Cake Coins" >
+  <a href="" onclick="MagnetPow();return false;" >
+<img src="Images/Magnet.png" id="SHOPIMG" /></a> 
+    </acronym>
+  -Cake Magnet- Get a Metalic Magnetic Makeover and become more attractive than you used to be - 1000 Cake Coins ~ Bring the Cake to you | Lasts Forever (<a href="" onclick="MagnetNoWork();return false" >Why?</a>)
+
+  <br/><hr/>
+
+  <!--Duplicate-->
+    <acronym title="Power - Twins - 200 Cake Coins" >
+  <a href="" onclick="TwinPow();return false;" >
+<img src="Images/Duplicate.png" id="SHOPIMG" /></a> 
+    </acronym>
+  -Twin Help- You have a twin??? - 200 Cake Coins ~ Make the Cake 2x its current value | Lasts 1 minute
+
+  <br/><hr/>
+
+  <!--Triple-->
+    <acronym title="Power - Triples - 300 Cake Coins" >
+  <a href="" onclick="TriplePow();return false;" >
+<img src="Images/Triples.png" id="SHOPIMG" /></a> 
+    </acronym>
+  -Tri Guys- Why do you not tell me these things... - 300 Cake Coins ~ Make the Cake 3x its current value | Lasts 45 Seconds
+
+  <br/><hr/>
+
+  <!--Teleport-->
+    <acronym title="Power - Teleportation - 150 Cake Coins" >
+      <a href="" onclick="TpPow();return false;" >
+<img src="Images/Teleport.png" id="SHOPIMG" /></a> 
+    </acronym>
+  -Teleportation- Teleport to where you wish - 150 Cake Coins ~ Click to where you want to go 
+
+    </div>
+	
+  <!--Skins-->
+  <div id="SKINS" >
+
+  <h1>
+    <img src="Images/Skins.gif" id="ShopTP" />
+    Skins - Change Your head (Not literally) ~ 16 Items
+    <acronym title="Back to the Game!" >
+  <a href="#GAME" ><img src="Images/Back.png" id="ShopTP" /></a>
+</acronym>
+  </h1>
+
+  <!--Normal-->
+  	<acronym title="Skin - Default Steve - 0 Cake Coins" >
+  <a href="" onclick="Steve();return false;" >
+<img src="Images/SimpleSteve.png" id="SHOPIMG" /></a> 
+  	</acronym>
+  "Steve" The Famous Steve - 0 Cake Coins
+
+  <br/><hr/>
+
+  <!--Strobot-->
+    <acronym title="Skin - Strobot - 25 Cake Coins" >
+  <a href="" onclick="Strobot();return false;" >
+<img src="Images/RobotSteve.png" id="SHOPIMG" /></a> 
+    </acronym>
+  "Strobot" METALIC STEVE!.. And no, he isn't a strobe light - 25 Cake Coins ~ Taking Steve and placing him into a robot-maker, this came out. But apparently he isn't in the same mood as steve...
+
+  <br/><hr/>
+
+  <!--Steve Wife-->
+  	<acronym title="Skin - Girl Steve - 25 Cake Coins" >
+  <a href="" onclick="Stephany();return false;" >
+<img src="Images/Steve Wife.png" id="SHOPIMG" /></a> 
+  	</acronym>
+  "Stephany" Steve's Wife (Girl Version of Steve) - 25 Cake Coins ~ Steve loves cake, so his wife must get it for him, and she is determined
+
+  <br/><hr/>
+
+  <!--Cake Ninja-->
+  	<acronym title="Skin - Ninjadude - 25 Cake Coins" >
+  <a href="" onclick="Ninja();return false;" >
+<img src="Images/SteveNinja.png" id="SHOPIMG" /></a> 
+  	</acronym>"Ninjadude" The Speedy Cake Ninja - 25 Cake Coins ~ A Skater and A ninja, He's pretty fast 
+
+  <br/><hr/>
+
+  <!--Piglet-->
+  	<acronym title="Skin - Pigsy - 25 Cake Coins" >
+  <a href="" onclick="Piglet();return false;" >
+<img src="Images/Piggy.png" id="SHOPIMG" /></a> 
+  	</acronym>
+  "Pigsy" Pigs Ought to be able to Pig out on Cake too! - 25 Cake Coins ~ Specialy Trained by Piggy Riders and his Love for Cake, He makes the best companion in Cake Eating
+
+  <br/><hr/>
+
+  <!--Grace-->
+  	<acronym title="Skin - Grace - 25 Cake Coins" >
+  <a href="" onclick="Grace();return false;" >
+<img src="Images/Grace.png" id="SHOPIMG" /></a> 
+  	</acronym>"Grace" The Nimble Gymnast - 25 Cake Coins ~ Being a girl that has Acrobatic skills and is a Gymnast, Grace can get that cake like none else
+
+  	<br/><hr/>
+
+  	<!--FLash-->
+  	<acronym title="Skin - Flash - 25 Cake Coins" >
+  <a href="" onclick="Flash();return false;" >
+<img src="Images/Flash.png" id="SHOPIMG" /></a> 
+  	</acronym>"Flash" The Name says it all - 25 Cake Coins ~ No, I wasn't lying about Grace being the Best person to get cake, this is not a person, its a Superhero!
+
+  	<br/><hr/>
+
+  	<!--Charged FLash-->
+  	<acronym title="Skin - Flash - 25 Cake Coins" >
+  <a href="" onclick="Flash2();return false;" >
+<img src="Images/FlashY.png" id="SHOPIMG" /></a> 
+  	</acronym>"Charged Flash" More faster than he used to be - 25 Cake Coins ~ Hit by a lighting bolt, flash got even more flashy by being flashically charged with flashy and fantastical flashes... 
+
+    <br/><hr/>
+
+    <!--Pandy-->
+    <acronym title="Skin - Pandy - 25 Cake Coins" >
+  <a href="" onclick="Panda();return false;" >
+<img src="Images/Panda.png" id="SHOPIMG" /></a> 
+    </acronym>"Pandy" He Has nothing to do with speed... - 25 Cake Coins ~ He is a Panda, but most call him Pandy, Panda's r slow, but don't say that infront of him.....
+
+    <br/><hr/>
+
+    <!--PumkinGolem-->
+    <acronym title="Skin - PumpkinGolem - 25 Cake Coins" >
+  <a href="" onclick="PumpG();return false;" >
+<img src="Images/Pumpkin.png" id="SHOPIMG" /></a> 
+    </acronym>"SnowGolem" Shoot Snowballs (Only for advertisement) - 25 Cake Coins ~ Made from Snow and a Pumpkin, he's... he's... well, he's a snow golem... Thats all I can say
+
+    <br/><hr/>
+
+    <!--IronGolem-->
+    <acronym title="Skin - IronGolem - 25 Cake Coins" >
+  <a href="" onclick="IronG();return false;" >
+<img src="Images/Iron.png" id="SHOPIMG" /></a> 
+    </acronym>"Iron Golem" Throw Enemies Into The Air (Only for advertisement) - 25 Cake Coins ~ He Protects the Villagers, but he can collect cake if u want him too
+
+    <br/><hr/>
+
+    <!--Wither-->
+    <acronym title="Skin - Wither - 25 Cake Coins" >
+  <a href="" onclick="Wither();return false;" >
+<img src="Images/Wither.png" id="SHOPIMG" /></a> 
+    </acronym>"Wither" Killer of mobs - 25 Cake Coins ~ He destroys every mob... and Also destroys cake
+
+    <br/><hr/>
+
+    <!--BlingBot-->
+    <acronym title="Skin - BlingBot - 50 Cake Coins" >
+  <a href="" onclick="BlingB();return false;" >
+<img src="Images/BlingBot.png" id="SHOPIMG" /></a> 
+    </acronym>"BlingBot" For your "Blingy" Needs - 50 Cake Coins ~ Made from Redstone, Gold, Butter, and Money. A perfect addition to your golden palace.
+
+    <br/><hr/>
+
+    Skin Requests!
+
+    <br/><hr/>
+
+    <!--Creeper-->
+    <acronym title="Skin - Creeper - 15 Cake Coins" >
+  <a href="" onclick="Creeper();return false;" >
+<img src="Images/Creeper.png" id="SHOPIMG" /></a> 
+    </acronym>"Creeper" Thossse are sssome niccce Diamondsss you got theeere - 15 Cake Coins ~ BOOM ~
+    <a href="http://www.planetminecraft.com/member/xxcookiecrusherxx/" target="PMC" >xXCookieCrusherXx</a> wanted me to make a creeper to match his picture
+
+    <br/><hr/>
+
+    <!--Zlimo-->
+    <acronym title="Skin - Creeper - 15 Cake Coins" >
+  <a href="" onclick="Zlimo();return false;" >
+<img src="Images/Zlimo.png" id="SHOPIMG" /></a> 
+    </acronym>"Zlimo" God Of Slimes - 15 Cake Coins ~ Pretty Slimey ~
+    <a href="http://www.planetminecraft.com/member/flameanzer789/" target="PMC" >flameanzer785</a> asked me to make a head of his Zlimo Skin, which he enterend in the 
+    <a href="http://www.planetminecraft.com/contests/original-god-goddesses-skin-contest/" target="PMC" >PMC Gods Contest</a>!
+
+    <br/><hr/>
+
+    <!--Dino Skin-->
+    <acronym title="Skin - ??? - 15 Cake Coins" >
+  <a href="" onclick="RedDino();return false;" >
+<img src="Images/RedDino.png" id="SHOPIMG" /></a> 
+    </acronym>'RedDino' Rawr? - 15 Cake Coins ~ Is he a Human? Or a RedDino? That's for you to decide! ~
+    <a href="http://www.planetminecraft.com/member/red_dino/" target="PMC" >Red Dino</a> requested for me to make a head of his very first skin 
+
+  </div>
+
+  <!--Cakes-->
+  <div id="CAKES" >
+
+  <h1>
+    <img src="Images/Cakes.gif" id="ShopTP" />
+    Cakes - Boost your cake value ~ 7 Items
+    <acronym title="Back to the Game!" >
+  <a href="#GAME" ><img src="Images/Back.png" id="ShopTP" /></a>
+</acronym>
+  </h1>
+
+  	<!--Strawberry Cake-->
+  	<acronym title="Cake - Strawberry Shortcake - 30 Cake Coins" >
+  <a href="" onclick="Berry();return false;" >
+<img src="Images/SuperStrawberry.png" id="SHOPIMG" /></a> 
+  	</acronym>
+  Strawberry Shortcake - 30 Cake Coins ~ Every One Loves Strawberries... Right? ~ Cake Value: 2
+
+  <br/><hr/>
+
+  <!--Chocolate Cake-->
+  	<acronym title="Cake - Double Chocolate - 60 Cake Coins" >
+  <a href="" onclick="Choco();return false;" >
+<img src="Images/DoubleChoco.png" id="SHOPIMG" /></a> 
+  	</acronym>
+  Double Chocolake - 60 Cake Coins ~ Double the Chocolate Double the Fun ~ Cake Value: 3
+
+  <br/><hr/>
+
+  <!--Nether Cake-->
+  	<acronym title="Cake - Nether Cake - 120 Cake Coins" >
+  <a href="" onclick="Lava();return false;" >
+<img src="Images/LavaCake.png" id="SHOPIMG" /></a> 
+  	</acronym>
+  Nether Bake - 120 Cake Coins ~ This little Lava Baby is infused with Ghast Fireballs, Exploding into more Cake Coins, Careful, its Hot ~ Cake Value: 4
+
+  <br/><hr/>
+
+  <!--Ender Cake-->
+  	<acronym title="Cake - Ender Cake - 480 Cake Coins" >
+  <a href="" onclick="Ender();return false;" >
+<img src="Images/EnderCake.png" id="SHOPIMG" /></a> 
+  	</acronym>
+  Ender Make - 480 Cake Coins ~ Feel the Power of the Enderman ~ Cake Value: 5
+
+  <br/><hr/>
+
+  <!--Lightning Cake-->
+  	<acronym title="Cake - Lightning Cake - 1000 Cake Coins" >
+  <a href="" onclick="Lightning();return false;" >
+<img src="Images/LightningCake.png" id="SHOPIMG" /></a> 
+  	</acronym>
+  Lightning Cake - 1000 Cake Coins ~ Cake infused with Lightning. Although its festive, it can't be topped! (Get it? Topped? Hahaha... I missed the punchline...) ~ Cake Value: 10 ~ Bonus Speed: 100px per Sec.
+  	
+  <br/><hr/>
+
+  <!--Bling Cake-->
+  	<acronym title="Cake - Baked Bling - 1500 Cake Coins" >
+  <a href="" onclick="Gold();return false;" >
+<img src="Images/BakedBling.png" id="SHOPIMG" /></a> 
+  	</acronym>
+  Baked Bling - 1500 Cake Coins ~ The Cake Has a SLIGHT hint of butter ~ Cake Value: 100 
+
+  <br/><hr/>
+
+  <!--Blightning-->
+  <acronym title="Cake - Blightning - 3000 Cake Coins" >
+  <a href="" onclick="Blightning();return false;" >
+<img src="Images/LightningCake2.png" id="SHOPIMG" /></a> 
+    </acronym>
+  Blightning Cake (Blight~ning) - 3000 Cake Coins ~ Bakers and Scientists consulted about how they could...<br/><br/>
+  1: Make a cake that is worth more than the previous cake, <br/>
+  2: Combine The Lightning with the Gold, and <br/>
+  3: Make a more pretty, festive Cake than its last form (Lightning Cake) ~ Cake Value: 1000 (No, Not A Typo)
+
+  
+  </div>
+
+  <!--Backgrounds-->
+  <div id="BACKGROUNDS" >
+
+    <h1>
+      <img src="Images/Grasses.gif" id="ShopTP" />
+      Backgrounds - Change your superflat world ~ 9 Items
+      <acronym title="Back to the Game!" >
+  <a href="#GAME" ><img src="Images/Back.png" id="ShopTP" /></a>
+</acronym>
+    </h1>
+
+    <!--Normall-->
+    <acronym title="Normal Overworld - 0 Cake Coins" >
+      <a href="" onclick="NormalB();return false" >
+        <img src="Images/GrassBackground.png" id="SHOPIMG" /></a>
+    </acronym>
+    OverFlat - The Normal SuperFlat - 0 Coins
+
+    <br/><hr/>
+
+     <!--Aether-->
+    <acronym title="Aether Flat - 25 Cake Coins" >
+      <a href="" onclick="AetherB();return false" >
+        <img src="Images/AetherBack.png" id="SHOPIMG" /></a>
+    </acronym>
+    Aetherflat - Totally Rare - 25 Coins
+
+    <br/><hr/>
+
+    <!--Nether-->
+    <acronym title="Nether Flat- 25 Cake Coins" >
+      <a href="" onclick="NederB();return false" >
+        <img src="Images/NetherBack.png" id="SHOPIMG" /></a>
+    </acronym>
+    NetherFlat - A Flat Nether? - 25 Coins
+
+    <br/><hr/>
+
+    <!--Ender-->
+    <acronym title="Ender World - 25 Cake Coins" >
+      <a href="" onclick="EnderB();return false" >
+        <img src="Images/EnderBack.png" id="SHOPIMG" /></a>
+    </acronym>
+    Enderflat - Never Before Seen - 25 Coins
+
+    <br/><hr/>
+
+    <!--Water-->
+    <acronym title="Water World - 25 Cake Coins" >
+      <a href="" onclick="WaterB();return false" >
+        <img src="Images/WaterWorld.png" id="SHOPIMG" /></a>
+    </acronym>
+    Water World - Also known as "Ocean" in Minecraft - 25 Coins
+
+    <br/><hr/>
+
+    <!--Lava-->
+    <acronym title="Lava Land - 25 Cake Coins" >
+      <a href="" onclick="LavaB();return false" >
+        <img src="Images/LavaLand.png" id="SHOPIMG" /></a>
+    </acronym>
+    Lava Land - Good thing it ain't real - 25 Coins
+
+    <br/><hr/>
+
+    <!--Piggy-->
+    <acronym title="Pig Palace - 25 Cake Coins" >
+      <a href="" onclick="PigB();return false" >
+        <img src="Images/PiggyBack.png" id="SHOPIMG" /></a>
+    </acronym>
+    Pig Palace - The Power of Royal Pink - 25 Coins
+
+    <br/><hr/>
+
+    <!--Marshmallow-->
+    <acronym title="Marshmallow Land - 25 Cake Coins" >
+      <a href="" onclick="MarshB();return false" >
+        <img src="Images/MarshLand.png" id="SHOPIMG" /></a>
+    </acronym>
+    Marshmallow Land - Who dosn't love marshamallows? - 25 Coins ~ It is a little hard too see the words with this
+     ^-^
+     
+     <br/><hr/>
+
+    <!--Gold Palace-->
+    <acronym title="Gold Palace - 50 Cake Coins" >
+      <a href="" onclick="GoldB();return false" >
+        <img src="Images/BlingLand.png" id="SHOPIMG" /></a>
+    </acronym>
+    Gold Land - For That Golden Palace you've always wanted - 50 Coins 
+
+    <br/><hr/>
+
+    <!--Iron Dimension-->
+    <acronym title="Iron Dimension - 25 Cake Coins" >
+      <a href="" onclick="IronB();return false" >
+        <img src="Images/IronLand.png" id="SHOPIMG" /></a>
+    </acronym>
+    Iron Dimension - ...Is there a Iron Dimension where Iron Golems Dwell?.. - 25 Coins 
+
+  </div>
+
+  <!--Speed Booster-->
+  <div id="BOOSTS" >
+
+  <h1>
+    <img src="Images/Boosters.gif" id="ShopTP" />
+    Speed Setter - Get Faster ~ 5 Items -!- NOTE: This DOES NOT add to your speed! It SETS your speed. MAKE SURE YOU READ THE ENDING OF EACH ITEM!!!
+    <acronym title="Back to the Game!" >
+  <a href="#GAME" ><img src="Images/Back.png" id="ShopTP" /></a>
+</acronym>
+  </h1>
+
+  <!--Booster1-->
+  	<acronym title="Mini Boost - 225px - 15 Cake Coins" >
+  <a href="" onclick="Boost1();return false;" >
+<img src="Images/Speed.png" id="SHOPIMG" /></a> 
+  	</acronym> Mini Speed - 15 Cake Coins ~ Look like Electric Sparks ~ Speed: 225px per Sec. 
+
+  <br/><hr/>
+
+  <!--Booster2-->
+  	<acronym title="Boost - 250px - 25 Cake Coins" >
+  		<a href="" onclick="Boost2();return false;" >
+<img src="Images/Speed2.png" id="SHOPIMG" /></a>
+  	</acronym> Better Speed - 25 Cake Coins ~ Disguise yourself as a Red Laser ~ Speed: 250px per Sec.
+
+  <br/><hr/>
+
+  <!--Booster3-->
+  	<acronym title="Big Boost - 300px - 60 Cake Coins" >
+  		<a href="" onclick="Boost3();return false;" >
+<img src="Images/Speed3.png" id="SHOPIMG" /></a>
+  	</acronym> More Speed - 60 Cake Coins ~ Be like Plasma ~ Speed: 300px per Sec.
+
+  <br/><hr/>
+
+  <!--Super Booster-->
+  	<acronym title="Super Boost - 600px - 300 Cake Coins" >
+  		<a href="" onclick="Boost4();return false;" >
+<img src="Images/Speed4.png" id="SHOPIMG" /></a>
+  	</acronym> Super Speed - 300 Cake Coins ~ The Earth Can't go faster ~ Speed: 600px per Sec.
+
+  	<br/><hr/>
+
+  	<!--Mega Booster-->
+  	<acronym title="Mega Boost - 1000px - 500 Cake Coins" >
+  		<a href="" onclick="Boost5();return false;" >
+<img src="Images/Speed5.png" id="SHOPIMG" /></a>
+  	</acronym> Ultra Speed - 500 Cake Coins ~ Powerful and as speedy as a lightning bolt ~ Speed: 1000px per Sec.
+
+  	<br/><hr/>
+
+  <h1>Info</h1>
+
+  All the Images were made by me, The Page, And all the of the Code was programmed by me.
+
+  <h1>Feedback</h1>
+
+  Giving me Feedback on what you think would be very nice and is recommended.<br/>
+  Tell me if you like it, don't, what it needs, Also tell me any bugs.<br/>
+
+  
+
+    <br/><hr/>
+
+</b>
+
+  <br/><br/><br/>
+  	
+  </div>
+  
+</body>
+</html>

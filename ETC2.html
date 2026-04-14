@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>ETC2 By Daniel M.</title>
+
+<style>
+
+	canvas {border-radius:10px;margin-left:auto;margin-right:auto}
+
+</style>
+
+<script>
+
+  var News = new Audio("Sounds/News.ogg")
+
+  function HowToPlayAlert() {setTimeout(function() {
+
+    News.play();
+
+    alert("---=How To Play ETC2=---\n\nPlease note this is just a demo of an unfinished game. If you wanna play it, go ahead... But eh... u r wasting ur time... \n\nMove with the WASD keys. Eat Cakes. Touch the pause button in the top right corner with your player then wait 3 seconds for it to pause. Once paused, use the arrow keys to move your cursor. Currently there is no way to escape the pause area so... yah... bye...\n\n-Dan")
+    },500);
+
+};
+
+</script>
+
+</head>
+
+<body onload="HowToPlayAlert()" >
+
+<center>
+<script src="Js/Etc2/ETC2.js" ></script>
+</center>
+
+</body>
+
+</html>

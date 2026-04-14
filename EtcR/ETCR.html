@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<!--Title-->	
+<title>ETCRewritten</title>
+
+<!--Title Image-->
+<link rel="shortcut icon" href="http://s2.postimg.org/vx7jbdt3p/Cake.png" 
+type="image/x-icon" />
+
+<!--URL image-->
+<link rel="shortcut icon" href="Images/Me.png" >
+
+<!--Style-->
+<link rel="stylesheet" type="text/css" href="Css/ETCR.css" />
+
+<!--jQuery src-->
+<script src="JQSrc/jQuery.js"></script>
+
+</head>
+<body id="Body" onload="GameLoading()" >
+
+  <div id="Game" >
+
+  <!--EtcR Game Js-->
+<script src="Js/EtcR/Game.js" ></script>
+
+  <!--EtcR Shop Js-->
+<script src="Js/EtcR/Shop.js" ></script>
+
+  <!--EtcR ShopSlides Js-->
+<script src="Js/EtcR/ShopAnime.js" ></script>
+
+  <!--EtcR Credits Js-->
+<script src="Js/EtcR/CredAnime.js" ></script>
+
+  <!--EtcR Sounds Js-->
+<script src="Js/EtcR/Sounds.js" ></script>
+
+  <!--EtcR Music Js-->
+<script src="Js/EtcR/Music.js" ></script>
+
+  <!--Shop Merchandise Js-->
+<script src="Js/EtcR/Shop Merchandise/Skins.js" ></script>
+
+  <!--Custom Alert Js-->
+<script src="Js/EtcR/CustomAlert.js" ></script>
+
+  <!--Load Data-->
+<script src="Js/EtcR/LoadData.js" ></script>
+
+  <!--EtcR ArrowPad-->
+   
+  <img onmousedown="UpHold = true" onmouseup="UpHold = false" 
+  id="UpButton" src="Images/ETCR/Controls/ArrowUp.png" />
+
+  <img onmousedown="LeftHold = true" onmouseup="LeftHold = false" 
+  id="LeftButton" src="Images/ETCR/Controls/ArrowLeft.png" />
+
+  <img onmousedown="CenterHold = true" onmouseup="CenterHold = false" 
+  id="CenterButton" src="Images/ETCR/Controls/Circle.png" />
+
+  <img onmousedown="RightHold = true" onmouseup="RightHold = false"
+   id="RightButton" src="Images/ETCR/Controls/ArrowRight.png" />
+
+  <img onmousedown="DownHold = true" onmouseup="DownHold = false" 
+  id="DownButton" src="Images/ETCR/Controls/ArrowDown.png" />
+
+  <!--Music Play/Pause Button-->
+  <img onclick="PPClicked()" id="MusicPP" src="Images/ETCR/Controls/ArrowRight.png" />
+
+  <!--Credits and Shop Text Buttons-->
+  <img id="CreditsButton" src="Images/ETCR/Controls/Credits.png" onclick="OpenCredits();PlayClickSound()" />
+  <img id="ShopButton" src="Images/ETCR/Controls/Shop.png" onclick="OpenShop();PlayClickSound()" />
+  
+  <!--Music Bars-->
+  <!--<audio controls id="MusicBarKD" >
+      <source src="Music/Desert.ogg" />
+  </audio>
+
+  <audio controls id="MusicBarC" >
+      <source src="Music/Clowns.ogg" />
+  </audio>
+
+  <audio controls id="MusicBarFF" >
+      <source src="Music/FightFurther.ogg" />
+  </audio>
+
+  <audio controls id="MusicBarAOMC" >
+      <source src="Music/Assault.ogg" />
+  </audio>
+
+  <audio controls id="MusicBarCY" >
+      <source src="Music/Cyarons.ogg" />
+  </audio>
+
+  <audio controls id="MusicBarAE" >
+      <source src="Music/Aeriths.ogg" />
+  </audio>
+
+  <audio controls id="MusicBarD" >
+      <source src="Music/Deeper.ogg" />
+  </audio>
+
+  <audio controls id="MusicBarEmpty" >
+      <source src="" />
+  </audio>-->
+
+  </div><b>
+
+  <img id="ShopBackButton" src="Images/ETCR/Controls/BackArrow.png" onclick="GoBack();PlayClickSound()" />
+  <center id="ShopHead" >
+    <img id="ShopHeadImg" src="Images/ETCR/Controls/Shop.png" />
+    <img id="UpgradesHeadImg" src="Images/ETCR/Controls/Upgrades.png" />
+    <img id="MusicHeadImg" src="Images/ETCR/Controls/Music.png" />
+    <img id="LooksHeadImg" src="Images/ETCR/Controls/Looks.png" />
+    <img id="HeadsHeadImg" src="Images/ETCR/Controls/Head.png" />
+
+    <br/><hr/>
+  </center>
+
+  <!--Shops-->
+  <div id="Shops" >
+
+      <center>
+        <img src="Images/ETCR/Controls/Upgrades.png" id="UpgradesImg" onclick="OpenUpgradesPortion();PlayClickSound()" />
+         &nbsp 
+        <img src="Images/ETCR/Controls/Music.png" id="MusicImg" onclick="OpenMusicPortion();PlayClickSound()" /> 
+          &nbsp 
+        <img src="Images/ETCR/Controls/Looks.png" id="LooksImg" onclick="OpenLooksPortion();PlayClickSound()" />
+      </center>
+
+ </div>
+
+    <div id="LooksPortion" >
+
+      <center>
+        <img src="Images/ETCR/Controls/Head.png" id="HeadsImg" onclick="OpenHeadsPortion();PlayClickSound()" />
+      </center>
+
+    </div>
+
+  <!-- ========================================================================================================== -->
+
+  <!--
+                                   _______   _______    _______
+      |\       /|   |         |   |       |     |      |
+      | \     / |   |         |   |             |      |
+      |  \   /  |   |         |   |_______      |      |
+      |   \ /   |   |         |           |     |      |
+      |    |    |   |_________|   |_______|  ___|___   |_______
+
+  -->
+
+  <!--Music Portion-->
+  <div id="MusicPortion" >
+
+  <!--Music-->
+  <div id="Music" >
+
+    <br/><br/><br/>
+
+    <!--<input type="checkbox" id="MBEButton" onclick="MBEClicked()" > Enable Music Bar-->
+
+    <br/><br/>
+
+    <img src="Images/ETCR/Music/KingDesert.png" id="SongImg" />
+    <img controls onclick="MusicSelected = 'KingDesert'" 
+    src="Images/ETCR/Controls/Select.png" id="KingDesertSelect" class="MusicSelectButton" />
+  King Of The Desert
+
+  <br/><br/>
+
+    <img src="Images/ETCR/Music/Clowns.png" id="SongImg" />
+    <img controls onclick="MusicSelected = 'Clowns'" 
+    src="Images/ETCR/Controls/Select.png" id="ClownsSelect" class="MusicSelectButton" />
+  Clowns
+
+  <br/><br/>
+
+    <img src="Images/ETCR/Music/FFurther.png" id="SongImg" />
+    <img controls onclick="MusicSelected = 'FightFurther'" 
+    src="Images/ETCR/Controls/Select.png" id="FightFurtherSelect" class="MusicSelectButton" />
+  Those Who Fight Further
+
+  <br/><br/>
+
+    <img src="Images/ETCR/Music/Assault.png" id="SongImg" />
+    <img controls onclick="MusicSelected = 'Assault'" 
+    src="Images/ETCR/Controls/Select.png" id="AssaultSelect" class="MusicSelectButton" />
+  Assault on Mist Castle
+
+  <br/><br/>
+
+    <img src="Images/ETCR/Music/Cyarons.png" id="SongImg" />
+    <img controls onclick="MusicSelected = 'CyaronsGate'" 
+    src="Images/ETCR/Controls/Select.png" id="CyaronsSelect" class="MusicSelectButton" />
+  Cyarons Gate
+
+  <br/><br/>
+
+    <img src="Images/ETCR/Music/Aeriths.png" id="SongImg" />
+    <img controls onclick="MusicSelected = 'Aeriths'" 
+    src="Images/ETCR/Controls/Select.png" id="AerithsSelect" class="MusicSelectButton" />
+  Aeriths Theme
+
+  <br/><br/>
+
+    <img src="Images/ETCR/Music/Deeper.png" id="SongImg" />
+    <img controls onclick="MusicSelected = 'Deeper'" 
+    src="Images/ETCR/Controls/Select.png" id="DeeperSelect" class="MusicSelectButton" />
+  Deeper
+
+  <br/><br/>
+
+  All music by <a href="http://www.tannerhelland.com/music-directory/" target="MUSIC" >Tanner Helland</a>
+
+</div></div>
+
+  <!-- ========================================================================================================== -->
+
+
+
+  <!-- ========================================================================================================== -->
+
+<!--Income-->
+<div id="Income" >
+	
+	<h1>
+    Income ~ 3 Items
+  </h1>
+
+  <!--10-->
+  <a href="" onclick="Income10();return false;" >
+<img src="Images/ETCR/10.png" id="ShopImg" /></a> 
+  #1 - 120 Cake Coins ~ Get 10 coins per minute
+
+  <br/><br/>
+
+  <!--20-->
+  <a href="" onclick="Income20();return false;" >
+<img src="Images/ETCR/20.png" id="ShopImg" /></a> 
+  #2 - 360 Cake Coins ~ Get 20 coins per minute
+
+  <br/><br/>
+
+  <!--30-->
+  <a href="" onclick="Income30();return false;" >
+<img src="Images/ETCR/30.png" id="ShopImg" /></a> 
+  #3 - 600 Cake Coins ~ Get 30 coins per minute
+	
+</div>
+
+  <!-- ========================================================================================================== -->
+
+  <!--Powers-->
+  <div id="Powers" >
+
+    <h1>
+    Powers ~ 5 Items
+  </h1>
+
+  <!--Speed-->
+  <a href="" onclick="SpeedPow();return false;" >
+<img src="Images/ETCR/Speedpow.png" id="ShopImg" /></a> 
+  Speed Greed - 25 Cake Coins ~ Multiply your current Speed by 2 | Lasts 1 minute
+
+  <br/><br/>
+
+  <!--Magnet-->
+  <a href="" onclick="MagnetPow();return false;" >
+<img src="Images/ETCR/Magnet.png" id="ShopImg" /></a> 
+  Cake Magnet - 1000 Cake Coins ~ Bring the Cake to you | Lasts Forever (<a href="" onclick="MagnetNoWork();return false" >Why?</a>)
+
+  <br/><br/>
+
+  <!--Duplicate-->
+  <a href="" onclick="TwinPow();return false;" >
+<img src="Images/ETCR/Duplicate.png" id="ShopImg" /></a> 
+  Twin Help - 200 Cake Coins ~ Make the Cake 2x its current value | Lasts 1 minute
+
+  <br/><br/>
+
+  <!--Triple-->
+  <a href="" onclick="TriplePow();return false;" >
+<img src="Images/ETCR/Triples.png" id="ShopImg" /></a> 
+  Tri Guys - 300 Cake Coins ~ Make the Cake 3x its current value | Lasts 45 Seconds
+
+  <br/><br/>
+
+  <!--Teleport-->
+      <a href="" onclick="return false;" >
+<img src="Images/ETCR/Teleport.png" id="ShopImg" /></a> 
+  Teleportation - 150 Cake Coins ~ Tap to where you want to go (In Developement)
+
+    </div>
+
+  <!-- ========================================================================================================== -->
+	
+  <!--
+       _______          _    _______
+      |       |   |   _/        |
+      |           | /           |
+      |_______    |\_           |
+              |   |  \_         |
+      |_______|   |    \_    ___|___
+
+  -->
+
+  <div id="Skins" >
+
+  <br/><br/>
+
+  <!--Normal-->
+  <a href="" onclick="EquipOriginalSkin();return false;" >
+  <img src="Images/ETCR/Skins/Male/Original.png" id="ShopImg" /></a>
+
+  <!--Ninja-->
+  <a href="" onclick="BuyNinjaSkin();return false;" >
+  <img src="Images/ETCR/Skins/Male/Ninja.png" id="ShopImg" /></a>
+
+  <!--Blocky Steve-->
+  <a href="" onclick="BuyBlockySteveSkin();return false;" >
+  <img src="Images/ETCR/Skins/Male/BlockSteve.png" id="ShopImg" /></a>
+
+  </div>
+
+  <!-- ========================================================================================================== -->
+
+  <!--Cakes-->
+  <div id="Cakes" >
+
+  <h1>
+    Cakes ~ 7 Items
+  </h1>
+
+  	<!--Strawberry Cake-->
+  <a href="" onclick="Berry();return false;" >
+<img src="Images/ETCR/SuperStrawberry.png" id="ShopImg" /></a> 
+  	Strawberry Shortcake - 30 Cake Coins ~ Cake Value: 2$
+
+  <br/><br/>
+
+  <!--Chocolate Cake-->
+  <a href="" onclick="Choco();return false;" >
+<img src="Images/ETCR/DoubleChoco.png" id="ShopImg" /></a> 
+  Double Chocolake - 60 Cake Coins ~ Cake Value: 3$
+
+  <br/><br/>
+
+  <!--Nether Cake-->
+  <a href="" onclick="Lava();return false;" >
+<img src="Images/ETCR/LavaCake.png" id="ShopImg" /></a> 
+  	Nether Bake - 120 Cake Coins ~ Cake Value: 4$
+
+  <br/><br/>
+
+  <!--Ender Cake-->
+  <a href="" onclick="Ender();return false;" >
+<img src="Images/ETCR/EnderCake.png" id="ShopImg" /></a> 
+  Ender Make - 480 Cake Coins ~ Cake Value: 5$
+
+  <br/><br/>
+
+  <!--Lightning Cake-->
+  <a href="" onclick="Lightning();return false;" >
+<img src="Images/ETCR/LightningCake.png" id="ShopImg" /></a> 
+  Lightning Cake - 1000 Cake Coins ~ Cake Value: 10$
+  	
+  <br/><br/>
+
+  <!--Bling Cake-->
+  <a href="" onclick="Gold();return false;" >
+<img src="Images/ETCR/BakedBling.png" id="ShopImg" /></a> 
+  	
+  Bling Bake - 1500 Cake Coins ~ Cake Value: 100 
+
+  <br/><br/>
+
+  <!--Blightning-->
+  <a href="" onclick="Blightning();return false;" >
+<img src="Images/ETCR/LightningCake2.png" id="ShopImg" /></a> 
+    
+  Blightning Cake - 3000 Cake Coins ~ Cake Value: 1000$ (No, Not A Typo)
+
+  </div>
+
+  <!-- ========================================================================================================== -->
+
+  <!--Backgrounds-->
+  <div id="Backgrounds" >
+
+    <h1>
+      Backgrounds ~ 9 Items
+    </h1>
+
+    ---All backgrounds cost 25 Cake Coins unless marked<br/><br/>
+
+    <!--Normall-->
+      <a href="" onclick="NormalB();return false" >
+        <img src="Images/ETCR/GrassBackground.png" id="ShopImg" /></a>
+    
+    OverFlat - 0 Coins
+
+    <br/><br/>
+
+     <!--Aether-->
+      <a href="" onclick="AetherB();return false" >
+        <img src="Images/ETCR/AetherBack.png" id="ShopImg" /></a>
+    Aetherflat
+
+    <br/><br/>
+
+    <!--Nether-->
+      <a href="" onclick="NederB();return false" >
+        <img src="Images/ETCR/NetherBack.png" id="ShopImg" /></a>
+    NetherFlat
+
+    <br/><br/>
+
+    <!--Ender-->
+      <a href="" onclick="EnderB();return false" >
+        <img src="Images/ETCR/EnderBack.png" id="ShopImg" /></a>
+    Enderflat
+
+    <br/><br/>
+
+    <!--Water-->
+      <a href="" onclick="WaterB();return false" >
+        <img src="Images/ETCR/WaterWorld.png" id="ShopImg" /></a>
+     Water World
+
+    <br/><br/>
+
+    <!--Lava-->
+      <a href="" onclick="LavaB();return false" >
+        <img src="Images/ETCR/LavaLand.png" id="ShopImg" /></a>
+    Lava Land
+
+    <br/><br/>
+
+    <!--Piggy-->
+      <a href="" onclick="PigB();return false" >
+        <img src="Images/ETCR/PiggyBack.png" id="ShopImg" /></a>
+    Pig Palace
+
+    <br/><br/>
+
+    <!--Marshmallow-->
+      <a href="" onclick="MarshB();return false" >
+        <img src="Images/ETCR/MarshLand.png" id="ShopImg" /></a>
+    Marshmallow Land
+     
+     <br/><br/>
+
+    <!--Gold Palace-->
+      <a href="" onclick="GoldB();return false" >
+        <img src="Images/ETCR/BlingLand.png" id="ShopImg" /></a>
+    Gold Land - 50 Coins 
+
+    <br/><br/>
+
+    <!--Iron Dimension-->
+      <a href="" onclick="IronB();return false" >
+        <img src="Images/ETCR/IronLand.png" id="ShopImg" /></a>
+    Iron Dimension
+
+  </div>
+
+  <!-- ========================================================================================================== -->
+
+  <!--Speed Booster-->
+  <div id="Speed" >
+
+  <h1>
+    Speed Setter ~ 5 Items 
+  </h1>
+
+  <!--Booster1-->
+  <a href="" onclick="Boost1();return false;" >
+<img src="Images/ETCR/Speed.png" id="ShopImg" /></a> 
+  	 Mini Speed - 15 Cake Coins ~ Speed: 225px per Sec. 
+
+  <br/><br/>
+
+  <!--Booster2-->
+  		<a href="" onclick="Boost2();return false;" >
+<img src="Images/ETCR/Speed2.png" id="ShopImg" /></a>
+  	 Better Speed - 25 Cake Coins ~ Speed: 250px per Sec.
+
+  <br/><br/>
+
+  <!--Booster3-->
+  		<a href="" onclick="Boost3();return false;" >
+<img src="Images/ETCR/Speed3.png" id="ShopImg" /></a>
+  	 More Speed - 60 Cake Coins ~ Speed: 300px per Sec.
+
+  <br/><br/>
+
+  <!--Super Booster-->
+  		<a href="" onclick="Boost4();return false;" >
+<img src="Images/ETCR/Speed4.png" id="ShopImg" /></a>
+  	 Super Speed - 300 Cake Coins ~ Speed: 600px per Sec.
+
+  	<br/><br/>
+
+  	<!--Mega Booster-->
+  		<a href="" onclick="Boost5();return false;" >
+<img src="Images/ETCR/Speed5.png" id="ShopImg" /></a>
+  	 Ultra Speed - 500 Cake Coins ~ Speed: 1000px per Sec.
+
+  	<br/><br/>
+
+  </div>
+
+  <!-- ========================================================================================================== -->
+
+  <div id="Credits" >
+
+    <center>
+
+  <img id="CredHeadImg" src="Images/ETCR/Controls/Credits.png" /><br/><hr/>
+  <br/><br/><br/><br/><br/><br/><br/>
+
+  <div id="SpecialThxCred" ><h2><img src="Images/ETCR/Credits/Thanks.png" /> Special Thanks To</h2>
+  <a href="http://html.net/" target="Links" >Html.net</a>(Html, Css, and Javascript Learned)<br/>
+  <a href="http://www.w3schools.com/" target="Links" >W3Schools.com</a>(Programming Reference)<br/>
+  <a href="http://www.lostdecadegames.com/" target="Links" >Lost Decade Games</a>(Canvas Learned)<br/>
+  <a href="http://www.tannerhelland.com/" target="Links" >Tanner Helland</a>(Music)<br/><br/>
+  And My Family And Friends<br/></div>
+
+  <br/><br/><br/>
+
+  <div id="ImageCred" ><h2><img src="Images/ETCR/Credits/Images.png" /> Image Artists</h2>
+  Daniel</div>
+  <div id="HtmlCred" ><h2><img src="Images/ETCR/Credits/Html.png" /> Html Writers</h2>
+  Daniel</div>
+  <div id="CssCred" ><h2><img src="Images/ETCR/Credits/Css.png" /> Css Writers</h2>
+  Daniel</div>
+  <div id="JavascriptCred" ><h2><img src="Images/ETCR/Credits/JavaScript.png" /> Javascript Programmers</h2>
+  Daniel</div>
+
+  <br/><br/>
+
+  <img id="CredBackButton" src="Images/ETCR/Controls/BackArrow.png" onclick="CredGoBack();PlayClickSound()" />
+
+    </center>
+
+  </div>
+
+  <!-- ========================================================================================================== -->
+
+    <br/><br/>
+
+  <div id="CustomAlert" >
+
+    <!--Divs and all-->
+    <div id="CustomAlertBackground" onclick="CloseAlert()" ></div>
+    <div id="ResistantCABackground" ></div>
+    <div id="CustomAlertTextBox" ></div>
+    <div id="CustomAlertText" >Words Here</div>
+
+    <!--Shop Images-->
+    <img class="CustomAlertImg" id="NoMoneyImage" src="Images/ETCR/Alert/NEMHighRes.png" />
+    <img class="CustomAlertImg" id="PurchaseImage" src="Images/ETCR/Alert/PurchasedHighRes.png" />
+    <img class="CustomAlertImg" id="EquipImage" src="Images/ETCR/Alert/EquippedHighRes.png" />
+
+    <!--LoadGame Images-->
+    <img class="CustomAlertImg" id="LoadingImage" src="Images/ETCR/Alert/LoadAnime/GameLoading.png" />
+    <img class="CustomAlertImg" id="LoadingAnime" src="Images/ETCR/Alert/LoadAnime/LoadAnime.gif" />
+    <img class="CustomAlertImg" id="LoadedImage" src="Images/ETCR/Alert/LoadAnime/GameLoaded.png" />
+
+    <!--TutorialAsk Images-->
+    <img class="CustomAlertImg" id="TakeTutorialImage" src="Images/ETCR/Alert/LoadAnime/TakeTutorial.png" />
+    <img class="CustomAlertImg" id="TakeTutorialAnime" src="Images/ETCR/Alert/LoadAnime/TutorialAnime.gif" />
+    <img class="CustomAlertImg" id="TakingTutorialImage" src="Images/ETCR/Alert/LoadAnime/TakingTutorial.png" />
+    <!--TutorialAsk Buttons-->
+    <img id="TutYesButton" src="Images/ETCR/Alert/LoadAnime/Buttons/Yes.png" onclick="PlayClickSound();TutorialPlease()" />
+    <img id="TutNoButton" src="Images/ETCR/Alert/LoadAnime/Buttons/No.png" onclick="PlayClickSound();NoTutorial()" />
+    <img id="TutBeginYesButton" src="Images/ETCR/Alert/LoadAnime/Buttons/Yes.png" onclick="PlayClickSound();BeginTutorial()" />
+
+    <!--Tutorial Progress Images-->
+    <img class="CustomAlertImg" id="TutProgAnime" src="Images/ETCR/Alert/LoadAnime/TutProgAnime.gif" />
+    <img class="CustomAlertImg" id="TutorialProg0" src="Images/ETCR/Alert/LoadAnime/TutProgress0.png" />
+    <img class="CustomAlertImg" id="TutorialProg1" src="Images/ETCR/Alert/LoadAnime/TutProgress1.png" />
+    <img class="CustomAlertImg" id="TutorialProg2" src="Images/ETCR/Alert/LoadAnime/TutProgress2.png" />
+    <img class="CustomAlertImg" id="TutorialProg3" src="Images/ETCR/Alert/LoadAnime/TutProgress3.png" />
+    <img class="CustomAlertImg" id="TutorialProg4" src="Images/ETCR/Alert/LoadAnime/TutProgress4.png" />
+    <img class="CustomAlertImg" id="TutorialProg5" src="Images/ETCR/Alert/LoadAnime/TutProgress5.png" />
+    <img class="CustomAlertImg" id="TutorialProg6" src="Images/ETCR/Alert/LoadAnime/TutProgress6.png" />
+    <img class="CustomAlertImg" id="TutorialProg7" src="Images/ETCR/Alert/LoadAnime/TutProgress7.png" />
+    <img class="CustomAlertImg" id="TutorialProg8" src="Images/ETCR/Alert/LoadAnime/TutProgress8.png" />
+    <img class="CustomAlertImg" id="TutorialComplete" src="Images/ETCR/Alert/LoadAnime/TutorialComplete.png" />
+    <img class="CustomAlertImg" id="TutWaitAnime" src="Images/ETCR/Alert/LoadAnime/TutWaitAnime.gif" />
+
+  </div>
+  
+    <img id="TargetAnime" src="Images/ETCR/Alert/LoadAnime/TargetAnime.gif" />
+
+    <!-- Used for testing my custom alerts
+    <div onclick="NotEnoughMoney()" >Not Enough Money</div>
+    <div onclick="ItemPurchased()" >Purchased</div>
+    <div onclick="ItemEquipped()" >Equipped</div>-->
+
+</b>
+
+  <br/><br/><br/>
+  
+</body>
+</html>

@@ -1,0 +1,81 @@
+  /* EtcR Css Made By Dan */
+
+  /* Set canvas border curve and background color and hide until game starts loading */
+  canvas {background-color:white;border-radius:10px;display:none}
+
+  /* Set line looks */
+  hr {height:5px;border-radius:5px}
+
+  /* Hide everything until game starts loading */
+  #Game {display:none}
+
+  /* Set shop image border curve */
+  #ShopImg {width:24px;height:24px;border-radius:3px}
+
+  /* Set song image border curve */
+  #SongImg {width:30px;height:30px;border-radius:5px}
+
+  /* Set background color and font */
+	#Body {background-color:lightgray;font-family: Monaco, Consolas, "Lucida Console", monospace;border-radius:10px}
+
+  /* Hide all these */
+  #Shops, #MusicPortion, #Gamemode, #Income, #Powers, #Skins, #Cakes, #Backgrounds, #Speed, #Credits, #LooksPortion {display:none}
+
+  /* Put the arrowpad in it's spot */
+  /*#ArrowPad {position:absolute;top:230px;left:764px;width:84px;height:84px;background-color:lightgray}*/
+  #UpButton {position:absolute;top:230px;left:794px;width:24px;height:24px}
+  #LeftButton {position:absolute;top:260px;left:764px;width:24px;height:24px}
+  #CenterButton {position:absolute;top:260px;left:794px;width:24px;height:24px}
+  #RightButton {position:absolute;top:260px;left:824px;width:24px;height:24px}
+  #DownButton {position:absolute;top:290px;left:794px;width:24px;height:24px}
+
+  #CreditsButton {position:absolute;top:100px;left:730px;width:152px;height:32px;cursor:pointer}
+  #ShopButton {position:absolute;top:50px;left:750px;width:112px;height:32px;cursor:pointer}
+
+  #MusicPP {position:absolute;top:150px;left:790px;width:32px;height:32px;cursor:pointer}
+  #MBEButton {width:30px;height:30px;}
+
+  /*CustomAlert*/
+  #CustomAlert {display:none}
+  #CustomAlertBackground {opacity:0.5;left:0px;top:0px;width:100%;height:100%;background-color:black;position:absolute;display:none}
+  #ResistantCABackground {opacity:0.75;left:0px;top:0px;width:100%;height:100%;background-color:black;position:absolute;display:none}
+  #CustomAlertTextBox {height:40%;width:30%;top:25%;left:35%;position:absolute;background-color:#ddd;border:5px #222 solid}
+  #CustomAlertText {width:29%;top:0%;left:0%;position:absolute;}
+  .CustomAlertImg {width:9%;height:width;top:43%;left:45.5%;position:absolute;display:none}
+
+  #TutYesButton {top:50%;left:56.9%;width:72px;height:32px;position:absolute;display:none;cursor:pointer}
+  #TutNoButton {top:50%;left:38%;width:72px;height:32px;position:absolute;display:none;cursor:pointer}
+  #TutBeginYesButton {top:34%;left:47.5%;width:72px;height:32px;position:absolute;display:none;cursor:pointer}
+  #TargetAnime {top:99px;left:70px;position:absolute;width:36px;height:36px;z-index:-1;display:none}
+
+  /*#MusicBarEmpty {position:absolute;display:none;width:690px;top:340px;left:10px}
+  #MusicBarKD {position:absolute;display:none;width:690px;top:340px;left:10px}
+  #MusicBarC {position:absolute;display:none;width:690px;top:340px;left:10px}
+  #MusicBarFF {position:absolute;display:none;width:690px;top:340px;left:10px}
+  #MusicBarAOMC {position:absolute;display:none;width:690px;top:340px;left:10px}
+  #MusicBarCY {position:absolute;display:none;width:690px;top:340px;left:10px}
+  #MusicBarAE {position:absolute;display:none;width:690px;top:340px;left:10px}
+  #MusicBarD {position:absolute;display:none;width:690px;top:340px;left:10px}*/
+  .MusicSelectButton {width:122px;height:30px;cursor:pointer}
+
+  /*Credits*/
+  #HtmlCred, #CssCred, #JavascriptCred, #SpecialThxCred {display:none}
+  #CredHeadImg {width:152px;height:32px}
+  #CredBackButton {display:none;width:32px;height:32px;cursor:pointer}
+
+  /*Shop shtufffffffffff*/
+
+  /*Shop Button Images*/
+  #ShopHeadImg {width:112px;height:32px}
+  #UpgradesHeadImg {width:192px;height:32px;display:none}
+  #MusicHeadImg, #LooksHeadImg, #HeadsHeadImg {width:122px;height:32px;display:none}
+  #ShopHead {display:none}
+  #ShopBackButton {position:absolute;display:none;left:10px;width:32px;height:32px;cursor:pointer}
+
+  #UpgradesImg {width:192px;height:32px;cursor:pointer}
+
+  #LooksImg {width:122px;height:32px;cursor:pointer}
+  #HeadsImg {width:122px;height:32px;cursor:pointer}
+
+  #MusicImg {width:122px;height:32px;cursor:pointer}
+
